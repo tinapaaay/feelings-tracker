@@ -2,6 +2,8 @@
 
 A private feelings journal inspired by Inside Out. Pick an emotion, write a reflection, attach photos, and watch the page become a memory orb on your shelves.
 
+**Live site:** [https://tinapaaay.github.io/feelings-tracker/](https://tinapaaay.github.io/feelings-tracker/) (the browser-only guest journal; accounts need the server, see below)
+
 ## Run locally
 
 Requires **Node.js 22.13 or newer** (Node 24 is also supported). There are no third-party runtime dependencies.
